@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+D:/Zet/PBL5/ledc_basic/build/CMakeFiles/bootloader
+D:/Zet/PBL5/ledc_basic/build/CMakeFiles/bootloader.rule
+D:/Zet/PBL5/ledc_basic/build/CMakeFiles/bootloader-complete.rule
+D:/Zet/PBL5/ledc_basic/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+D:/Zet/PBL5/ledc_basic/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+D:/Zet/PBL5/ledc_basic/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+D:/Zet/PBL5/ledc_basic/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+D:/Zet/PBL5/ledc_basic/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+D:/Zet/PBL5/ledc_basic/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+D:/Zet/PBL5/ledc_basic/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule
