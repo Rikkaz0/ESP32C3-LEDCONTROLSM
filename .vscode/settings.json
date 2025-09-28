@@ -18,6 +18,9 @@
   "idf.flashType": "UART",
   "idf.portWin": "COM3",
   "files.associations": {
-    "esp_http_server.h": "c"
-  }
+    "esp_http_server.h": "c",
+    "freertos.h": "c",
+    "nvs_flash.h": "c"
+  },
+  "idf.currentSetup": "/home/huynh/esp-idf/v5.5.1/esp-idf"
 }
