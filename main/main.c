@@ -33,9 +33,9 @@ void app_main(void) {
     // Tasks
     xTaskCreate(led_control_task, "led_control_task", 4096, NULL, 5, NULL);
     xTaskCreate(led_auto_task, "led_auto_task", 4096, NULL, 5, NULL);
-    xTaskCreate(led_brightness_task, "led_brightness_task", 4096, NULL, 5, NULL);
-    xTaskCreate(led_status_task, "led_status_task", 4096, NULL, 5, NULL);
-    xTaskCreate(distance_task, "distance_task", 4096, NULL, 5, NULL);
+    xTaskCreate(led_brightness_task, "led_brightness_task", 4096, NULL, 4, NULL);
+    xTaskCreate(led_status_task, "led_status_task", 4096, NULL, 3, NULL);
+    xTaskCreate(distance_task, "distance_task", 4096, NULL, 3, NULL);
 
     // Wi-Fi + Web
     wifi_init_softap();

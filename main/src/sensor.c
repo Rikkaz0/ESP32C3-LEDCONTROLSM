@@ -44,7 +44,7 @@ void distance_task(void *pvParameters) {
             current_distance = -1.0;
             ESP_LOGW(TAG, "Distance read failed");
         }
-        vTaskDelay(pdMS_TO_TICKS(2000));
+        vTaskDelay(pdMS_TO_TICKS(1000));
     }
 }
 

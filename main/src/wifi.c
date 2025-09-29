@@ -15,8 +15,8 @@ void wifi_init_softap(void) {
 
     wifi_config_t wifi_config = {
         .ap = {
-            .ssid = "ESP32_LED",
-            .ssid_len = strlen("ESP32_LED"),
+            .ssid = "AFK",
+            .ssid_len = strlen("AFK"),
             .channel = 1,
             .password = "12345678",
             .max_connection = 4,
@@ -29,5 +29,5 @@ void wifi_init_softap(void) {
     esp_wifi_set_config(WIFI_IF_AP, &wifi_config);
     esp_wifi_start();
 
-    ESP_LOGI(TAG, "Wi-Fi AP started. SSID: ESP32_LED, PASS: 12345678");
+    ESP_LOGI(TAG, "Wi-Fi AP started. SSID: AFK, PASS: 12345678");
 }
